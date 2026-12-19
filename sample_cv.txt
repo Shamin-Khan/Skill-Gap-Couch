@@ -1,0 +1,20 @@
+Ayesha Khan
+ayesha.khan@example.com | +92 300 0000000 | Lahore
+
+Profile
+Computer science graduate interested in data and web development.
+
+Education
+BS Computer Science, Example University, 2026
+
+Skills
+Python, HTML, CSS, teamwork
+
+Experience
+Intern, Example Software House
+- Wrote Python scripts to clean sales data
+- Prepared weekly reports for the team
+
+Projects
+Student Portal
+- Built a Flask web app with a MySQL database

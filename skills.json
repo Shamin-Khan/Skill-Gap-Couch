@@ -1,0 +1,1971 @@
+[
+ {
+  "name": "Python",
+  "aliases": [
+   "python"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn syntax, data structures, functions, classes, files, exceptions, virtual environments, then build small scripts and projects.",
+  "resources": [
+   {
+    "title": "Official Python Tutorial",
+    "url": "https://docs.python.org/3/tutorial/",
+    "type": "Docs"
+   },
+   {
+    "title": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which type is immutable?",
+    "answer": "tuple",
+    "wrong": [
+     "list",
+     "dict",
+     "set"
+    ]
+   },
+   {
+    "q": "What does `[x*x for x in range(3)]` return?",
+    "answer": "[0, 1, 4]",
+    "wrong": [
+     "[1, 4, 9]",
+     "[0, 1, 2]",
+     "(0, 1, 4)"
+    ]
+   },
+   {
+    "q": "Which statement ensures a file is closed automatically?",
+    "answer": "with",
+    "wrong": [
+     "try",
+     "yield",
+     "assert"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Java",
+  "aliases": [
+   "java"
+  ],
+  "case_sensitive": false,
+  "notes": "Study OOP, collections, exceptions, generics, streams, then build a REST service.",
+  "resources": [
+   {
+    "title": "Learn Java (dev.java)",
+    "url": "https://dev.java/learn/",
+    "type": "Docs"
+   },
+   {
+    "title": "MOOC.fi Java Programming",
+    "url": "https://java-programming.mooc.fi/",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which keyword is used to inherit a class?",
+    "answer": "extends",
+    "wrong": [
+     "implements",
+     "inherits",
+     "super"
+    ]
+   },
+   {
+    "q": "Which collection does not allow duplicates?",
+    "answer": "HashSet",
+    "wrong": [
+     "ArrayList",
+     "LinkedList",
+     "Vector"
+    ]
+   },
+   {
+    "q": "What runs Java bytecode?",
+    "answer": "JVM",
+    "wrong": [
+     "JDK compiler",
+     "IDE",
+     "Maven"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "JavaScript",
+  "aliases": [
+   "javascript",
+   "ecmascript",
+   "es6"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn variables, functions, arrays, objects, DOM, async/await and modules.",
+  "resources": [
+   {
+    "title": "MDN JavaScript Guide",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "type": "Docs"
+   },
+   {
+    "title": "javascript.info",
+    "url": "https://javascript.info/",
+    "type": "Free tutorial"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does `===` check?",
+    "answer": "Value and type equality",
+    "wrong": [
+     "Value only",
+     "Reference only",
+     "Assignment"
+    ]
+   },
+   {
+    "q": "What does an async function always return?",
+    "answer": "A Promise",
+    "wrong": [
+     "A callback",
+     "undefined",
+     "A string"
+    ]
+   },
+   {
+    "q": "Which method creates a new array by transforming each item?",
+    "answer": "map",
+    "wrong": [
+     "forEach",
+     "push",
+     "splice"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "TypeScript",
+  "aliases": [
+   "typescript"
+  ],
+  "case_sensitive": false,
+  "notes": "Add static types to JavaScript: interfaces, unions, generics and narrowing.",
+  "resources": [
+   {
+    "title": "TypeScript Handbook",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does TypeScript mainly add to JavaScript?",
+    "answer": "Static typing",
+    "wrong": [
+     "A new runtime",
+     "Multithreading",
+     "A database"
+    ]
+   },
+   {
+    "q": "What does `string | number` mean?",
+    "answer": "A union type",
+    "wrong": [
+     "A tuple",
+     "A bitwise operation",
+     "An intersection type"
+    ]
+   },
+   {
+    "q": "TypeScript code is normally",
+    "answer": "compiled to JavaScript",
+    "wrong": [
+     "run directly by all browsers",
+     "compiled to bytecode",
+     "interpreted by Java"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "C++",
+  "aliases": [
+   "c++",
+   "cpp"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn pointers, references, memory management, STL containers, classes and RAII.",
+  "resources": [
+   {
+    "title": "learncpp.com",
+    "url": "https://www.learncpp.com/",
+    "type": "Free tutorial"
+   },
+   {
+    "title": "cppreference",
+    "url": "https://en.cppreference.com/",
+    "type": "Reference"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which frees memory allocated with `new[]`?",
+    "answer": "delete[]",
+    "wrong": [
+     "free",
+     "delete",
+     "remove"
+    ]
+   },
+   {
+    "q": "What does RAII tie resource lifetime to?",
+    "answer": "Object lifetime",
+    "wrong": [
+     "Program start",
+     "Compiler flags",
+     "Thread count"
+    ]
+   },
+   {
+    "q": "Which STL container is a dynamic array?",
+    "answer": "std::vector",
+    "wrong": [
+     "std::map",
+     "std::set",
+     "std::list"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "C#",
+  "aliases": [
+   "c#",
+   ".net",
+   "dotnet",
+   "asp.net"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn C# basics, OOP, LINQ, async, then ASP.NET Core.",
+  "resources": [
+   {
+    "title": "Microsoft C# docs",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is LINQ used for?",
+    "answer": "Querying data",
+    "wrong": [
+     "Styling pages",
+     "Compiling code",
+     "Managing threads only"
+    ]
+   },
+   {
+    "q": "Which keyword pauses an async method until a task finishes?",
+    "answer": "await",
+    "wrong": [
+     "yield",
+     "lock",
+     "wait"
+    ]
+   },
+   {
+    "q": "Which is a value type?",
+    "answer": "struct",
+    "wrong": [
+     "class",
+     "interface",
+     "delegate"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "SQL",
+  "aliases": [
+   "sql",
+   "mysql",
+   "postgresql",
+   "postgres",
+   "sqlite",
+   "sql server",
+   "t-sql"
+  ],
+  "case_sensitive": false,
+  "notes": "Practise SELECT, WHERE, JOIN, GROUP BY, subqueries, window functions and indexing.",
+  "resources": [
+   {
+    "title": "SQLBolt interactive lessons",
+    "url": "https://sqlbolt.com/",
+    "type": "Free practice"
+   },
+   {
+    "title": "PostgreSQL Tutorial",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which clause filters grouped results?",
+    "answer": "HAVING",
+    "wrong": [
+     "WHERE",
+     "ORDER BY",
+     "LIMIT"
+    ]
+   },
+   {
+    "q": "Which join keeps every row of the left table?",
+    "answer": "LEFT JOIN",
+    "wrong": [
+     "INNER JOIN",
+     "CROSS JOIN",
+     "RIGHT JOIN"
+    ]
+   },
+   {
+    "q": "What mainly speeds up lookups on a column?",
+    "answer": "An index",
+    "wrong": [
+     "A view",
+     "A trigger",
+     "A transaction"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "MongoDB",
+  "aliases": [
+   "mongodb",
+   "nosql"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn documents, collections, CRUD, aggregation pipeline and indexing.",
+  "resources": [
+   {
+    "title": "MongoDB University",
+    "url": "https://learn.mongodb.com/",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "MongoDB stores data as",
+    "answer": "documents",
+    "wrong": [
+     "rows",
+     "spreadsheets",
+     "graph edges only"
+    ]
+   },
+   {
+    "q": "Which stage filters documents in an aggregation pipeline?",
+    "answer": "$match",
+    "wrong": [
+     "$group",
+     "$project",
+     "$sort"
+    ]
+   },
+   {
+    "q": "A group of documents is called a",
+    "answer": "collection",
+    "wrong": [
+     "table space",
+     "schema",
+     "cluster key"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HTML/CSS",
+  "aliases": [
+   "html",
+   "css",
+   "html5",
+   "css3",
+   "tailwind",
+   "bootstrap"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn semantic HTML, the box model, Flexbox, Grid and responsive design.",
+  "resources": [
+   {
+    "title": "MDN Learn Web Development",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "type": "Docs"
+   },
+   {
+    "title": "web.dev Learn CSS",
+    "url": "https://web.dev/learn/css",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which element is semantic for site navigation?",
+    "answer": "<nav>",
+    "wrong": [
+     "<div>",
+     "<span>",
+     "<b>"
+    ]
+   },
+   {
+    "q": "Which CSS layout is best for rows and columns together?",
+    "answer": "Grid",
+    "wrong": [
+     "float",
+     "inline",
+     "position: static"
+    ]
+   },
+   {
+    "q": "What makes a layout adapt to screen width?",
+    "answer": "Media queries",
+    "wrong": [
+     "Comments",
+     "Doctype",
+     "Alt text"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "React",
+  "aliases": [
+   "react",
+   "react.js",
+   "reactjs",
+   "next.js"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn components, props, state, hooks, effects and data fetching.",
+  "resources": [
+   {
+    "title": "React official Learn",
+    "url": "https://react.dev/learn",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which hook stores component state?",
+    "answer": "useState",
+    "wrong": [
+     "useRoute",
+     "useStore",
+     "useHTML"
+    ]
+   },
+   {
+    "q": "Why do list items need a `key`?",
+    "answer": "To identify items between renders",
+    "wrong": [
+     "To style them",
+     "To encrypt them",
+     "To sort them automatically"
+    ]
+   },
+   {
+    "q": "Props are",
+    "answer": "read-only inputs to a component",
+    "wrong": [
+     "global variables",
+     "CSS rules",
+     "database rows"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Node.js",
+  "aliases": [
+   "node.js",
+   "nodejs",
+   "express.js",
+   "expressjs"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn the event loop, modules, npm, Express routing and middleware.",
+  "resources": [
+   {
+    "title": "Node.js Learn",
+    "url": "https://nodejs.org/en/learn",
+    "type": "Docs"
+   },
+   {
+    "title": "Express guide",
+    "url": "https://expressjs.com/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Node.js I/O is mainly",
+    "answer": "non-blocking",
+    "wrong": [
+     "blocking",
+     "multi-process only",
+     "compiled ahead of time"
+    ]
+   },
+   {
+    "q": "What is middleware in Express?",
+    "answer": "Functions that run during the request cycle",
+    "wrong": [
+     "A database",
+     "A CSS tool",
+     "A hosting plan"
+    ]
+   },
+   {
+    "q": "Which file lists project dependencies?",
+    "answer": "package.json",
+    "wrong": [
+     "index.html",
+     "node.lock.txt",
+     "README.md"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Django/Flask",
+  "aliases": [
+   "django",
+   "flask",
+   "fastapi"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn routing, templates, ORM, forms, authentication and deployment.",
+  "resources": [
+   {
+    "title": "Django tutorial",
+    "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+    "type": "Docs"
+   },
+   {
+    "title": "Flask quickstart",
+    "url": "https://flask.palletsprojects.com/en/stable/quickstart/",
+    "type": "Docs"
+   },
+   {
+    "title": "FastAPI tutorial",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does an ORM do?",
+    "answer": "Maps objects to database tables",
+    "wrong": [
+     "Minifies CSS",
+     "Manages DNS",
+     "Draws charts"
+    ]
+   },
+   {
+    "q": "Database schema changes in Django are applied with",
+    "answer": "migrations",
+    "wrong": [
+     "templates",
+     "middleware",
+     "fixtures only"
+    ]
+   },
+   {
+    "q": "A route/URL pattern maps",
+    "answer": "a request path to a function",
+    "wrong": [
+     "a table to a file",
+     "a user to a password",
+     "CSS to HTML"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "REST APIs",
+  "aliases": [
+   "rest api",
+   "rest apis",
+   "restful",
+   "api development",
+   "web services",
+   "apis"
+  ],
+  "case_sensitive": false,
+  "notes": "Understand resources, HTTP methods, status codes, authentication and versioning.",
+  "resources": [
+   {
+    "title": "MDN HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    "type": "Docs"
+   },
+   {
+    "title": "REST API Tutorial",
+    "url": "https://restfulapi.net/",
+    "type": "Guide"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which status code means a resource was created?",
+    "answer": "201",
+    "wrong": [
+     "200",
+     "204",
+     "404"
+    ]
+   },
+   {
+    "q": "Which HTTP method should be safe and read-only?",
+    "answer": "GET",
+    "wrong": [
+     "POST",
+     "DELETE",
+     "PATCH"
+    ]
+   },
+   {
+    "q": "401 means",
+    "answer": "authentication is required",
+    "wrong": [
+     "server crashed",
+     "not found",
+     "success"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Git",
+  "aliases": [
+   "git",
+   "github",
+   "gitlab",
+   "version control"
+  ],
+  "case_sensitive": false,
+  "notes": "Practise commits, branches, merge, rebase, pull requests and conflict resolution.",
+  "resources": [
+   {
+    "title": "Pro Git book",
+    "url": "https://git-scm.com/book/en/v2",
+    "type": "Free book"
+   },
+   {
+    "title": "Learn Git Branching",
+    "url": "https://learngitbranching.js.org/",
+    "type": "Free practice"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which command creates a local copy of a remote repository?",
+    "answer": "git clone",
+    "wrong": [
+     "git init",
+     "git fetch",
+     "git copy"
+    ]
+   },
+   {
+    "q": "What is a pull request for?",
+    "answer": "Reviewing changes before merging",
+    "wrong": [
+     "Deleting a repo",
+     "Installing packages",
+     "Compiling code"
+    ]
+   },
+   {
+    "q": "`git commit` records",
+    "answer": "staged changes",
+    "wrong": [
+     "every file on disk",
+     "only remote changes",
+     "untracked files automatically"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Linux",
+  "aliases": [
+   "linux",
+   "unix",
+   "bash",
+   "shell scripting"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn the file system, permissions, processes, pipes and shell scripts.",
+  "resources": [
+   {
+    "title": "Linux Journey",
+    "url": "https://linuxjourney.com/",
+    "type": "Free tutorial"
+   },
+   {
+    "title": "GNU Bash manual",
+    "url": "https://www.gnu.org/software/bash/manual/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which command changes file permissions?",
+    "answer": "chmod",
+    "wrong": [
+     "chown",
+     "ls",
+     "grep"
+    ]
+   },
+   {
+    "q": "What does `|` do in a shell?",
+    "answer": "Sends output to another command",
+    "wrong": [
+     "Runs in background",
+     "Comments a line",
+     "Deletes output"
+    ]
+   },
+   {
+    "q": "Which searches text inside files?",
+    "answer": "grep",
+    "wrong": [
+     "cd",
+     "mkdir",
+     "ps"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Docker",
+  "aliases": [
+   "docker",
+   "containerization",
+   "containers"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn images, containers, Dockerfiles, volumes, networks and Compose.",
+  "resources": [
+   {
+    "title": "Docker Get Started",
+    "url": "https://docs.docker.com/get-started/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A container is created from",
+    "answer": "an image",
+    "wrong": [
+     "a volume",
+     "a network",
+     "a port"
+    ]
+   },
+   {
+    "q": "Which file describes how to build an image?",
+    "answer": "Dockerfile",
+    "wrong": [
+     "docker.json",
+     "Makefile only",
+     "image.yaml"
+    ]
+   },
+   {
+    "q": "Where should persistent data go?",
+    "answer": "A volume",
+    "wrong": [
+     "The image layer",
+     "RAM",
+     "The Dockerfile"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Kubernetes",
+  "aliases": [
+   "kubernetes",
+   "k8s"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn pods, deployments, services, config maps and scaling.",
+  "resources": [
+   {
+    "title": "Kubernetes tutorials",
+    "url": "https://kubernetes.io/docs/tutorials/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The smallest deployable unit is a",
+    "answer": "Pod",
+    "wrong": [
+     "Node",
+     "Cluster",
+     "Service"
+    ]
+   },
+   {
+    "q": "Which object manages replicas and rolling updates?",
+    "answer": "Deployment",
+    "wrong": [
+     "ConfigMap",
+     "Secret",
+     "Namespace"
+    ]
+   },
+   {
+    "q": "A Service provides",
+    "answer": "a stable network address for Pods",
+    "wrong": [
+     "image building",
+     "source control",
+     "a database"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Cloud (AWS/Azure/GCP)",
+  "aliases": [
+   "aws",
+   "azure",
+   "gcp",
+   "google cloud",
+   "amazon web services",
+   "cloud computing"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn compute, storage, networking, IAM and cost basics on one provider first.",
+  "resources": [
+   {
+    "title": "AWS Skill Builder",
+    "url": "https://skillbuilder.aws/",
+    "type": "Free tier courses"
+   },
+   {
+    "title": "Microsoft Learn: Azure",
+    "url": "https://learn.microsoft.com/en-us/training/azure/",
+    "type": "Free course"
+   },
+   {
+    "title": "Google Cloud Skills Boost",
+    "url": "https://www.cloudskillsboost.google/",
+    "type": "Courses"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which is object storage?",
+    "answer": "Amazon S3",
+    "wrong": [
+     "Amazon EC2",
+     "AWS IAM",
+     "Amazon VPC"
+    ]
+   },
+   {
+    "q": "IAM is used to",
+    "answer": "control who can access what",
+    "wrong": [
+     "store images",
+     "route email",
+     "train models"
+    ]
+   },
+   {
+    "q": "Autoscaling means",
+    "answer": "adjusting capacity to demand",
+    "wrong": [
+     "fixed server count",
+     "manual backups",
+     "code formatting"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "CI/CD",
+  "aliases": [
+   "ci/cd",
+   "cicd",
+   "continuous integration",
+   "continuous delivery",
+   "jenkins",
+   "github actions"
+  ],
+  "case_sensitive": false,
+  "notes": "Automate build, test and deploy with a pipeline.",
+  "resources": [
+   {
+    "title": "GitHub Actions docs",
+    "url": "https://docs.github.com/en/actions",
+    "type": "Docs"
+   },
+   {
+    "title": "Jenkins handbook",
+    "url": "https://www.jenkins.io/doc/book/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Continuous integration means",
+    "answer": "merging and testing changes frequently",
+    "wrong": [
+     "releasing once a year",
+     "manual testing only",
+     "writing docs"
+    ]
+   },
+   {
+    "q": "A pipeline is",
+    "answer": "an automated sequence of stages",
+    "wrong": [
+     "a database index",
+     "a network cable",
+     "a UI component"
+    ]
+   },
+   {
+    "q": "If tests fail in CI you should",
+    "answer": "stop and fix before merging",
+    "wrong": [
+     "deploy anyway",
+     "delete the tests",
+     "ignore it"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Software Testing",
+  "aliases": [
+   "software testing",
+   "unit testing",
+   "selenium",
+   "pytest",
+   "junit",
+   "test automation",
+   "quality assurance"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn unit, integration and end-to-end testing and test case design.",
+  "resources": [
+   {
+    "title": "pytest docs",
+    "url": "https://docs.pytest.org/",
+    "type": "Docs"
+   },
+   {
+    "title": "Selenium docs",
+    "url": "https://www.selenium.dev/documentation/",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A unit test checks",
+    "answer": "a small piece of code in isolation",
+    "wrong": [
+     "the whole system",
+     "only the UI",
+     "network speed"
+    ]
+   },
+   {
+    "q": "Regression testing ensures",
+    "answer": "old features still work after changes",
+    "wrong": [
+     "code is formatted",
+     "users are happy",
+     "servers are cheap"
+    ]
+   },
+   {
+    "q": "A mock is used to",
+    "answer": "replace a real dependency",
+    "wrong": [
+     "speed up the CPU",
+     "design a logo",
+     "encrypt data"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Data Structures & Algorithms",
+  "aliases": [
+   "data structures",
+   "algorithms",
+   "dsa",
+   "problem solving skills"
+  ],
+  "case_sensitive": false,
+  "notes": "Study arrays, hash maps, trees, graphs, sorting, searching and Big-O.",
+  "resources": [
+   {
+    "title": "VisuAlgo",
+    "url": "https://visualgo.net/",
+    "type": "Visual practice"
+   },
+   {
+    "title": "LeetCode",
+    "url": "https://leetcode.com/",
+    "type": "Practice"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Binary search on sorted data is",
+    "answer": "O(log n)",
+    "wrong": [
+     "O(n)",
+     "O(n log n)",
+     "O(1)"
+    ]
+   },
+   {
+    "q": "Which is FIFO?",
+    "answer": "Queue",
+    "wrong": [
+     "Stack",
+     "Tree",
+     "Heap"
+    ]
+   },
+   {
+    "q": "Average lookup in a hash table is",
+    "answer": "O(1)",
+    "wrong": [
+     "O(n²)",
+     "O(n log n)",
+     "O(log n²)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "OOP",
+  "aliases": [
+   "oop",
+   "object-oriented",
+   "object oriented"
+  ],
+  "case_sensitive": false,
+  "notes": "Understand encapsulation, inheritance, polymorphism, abstraction and SOLID.",
+  "resources": [
+   {
+    "title": "Refactoring.Guru design patterns",
+    "url": "https://refactoring.guru/design-patterns",
+    "type": "Guide"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hiding internal state behind methods is",
+    "answer": "encapsulation",
+    "wrong": [
+     "inheritance",
+     "recursion",
+     "compilation"
+    ]
+   },
+   {
+    "q": "Same method call behaving differently per object is",
+    "answer": "polymorphism",
+    "wrong": [
+     "serialization",
+     "caching",
+     "indexing"
+    ]
+   },
+   {
+    "q": "The S in SOLID stands for",
+    "answer": "Single responsibility",
+    "wrong": [
+     "Static typing",
+     "Simple syntax",
+     "Shared state"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Machine Learning",
+  "aliases": [
+   "machine learning",
+   "scikit-learn",
+   "sklearn",
+   "predictive modelling",
+   "predictive modeling"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn data splits, regression, classification, evaluation metrics, overfitting and pipelines.",
+  "resources": [
+   {
+    "title": "Google ML Crash Course",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "type": "Free course"
+   },
+   {
+    "title": "scikit-learn user guide",
+    "url": "https://scikit-learn.org/stable/user_guide.html",
+    "type": "Docs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Great training but poor test performance indicates",
+    "answer": "overfitting",
+    "wrong": [
+     "underfitting",
+     "normalization",
+     "convergence"
+    ]
+   },
+   {
+    "q": "For rare positive cases, which is more informative than accuracy?",
+    "answer": "Precision and recall",
+    "wrong": [
+     "File size",
+     "Training time",
+     "Number of rows"
+    ]
+   },
+   {
+    "q": "The test set should be",
+    "answer": "kept unseen until final evaluation",
+    "wrong": [
+     "used for training",
+     "used to tune every step",
+     "a copy of training data"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Deep Learning",
+  "aliases": [
+   "deep learning",
+   "neural networks",
+   "tensorflow",
+   "pytorch",
+   "keras",
+   "computer vision",
+   "cnn"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn neural networks, backpropagation, CNNs, transformers and regularisation.",
+  "resources": [
+   {
+    "title": "fast.ai Practical Deep Learning",
+    "url": "https://course.fast.ai/",
+    "type": "Free course"
+   },
+   {
+    "title": "PyTorch tutorials",
+    "url": "https://pytorch.org/tutorials/",
+    "type": "Docs"
+   },
+   {
+    "title": "Dive into Deep Learning",
+    "url": "https://d2l.ai/",
+    "type": "Free book"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Backpropagation computes",
+    "answer": "gradients",
+    "wrong": [
+     "labels",
+     "datasets",
+     "file paths"
+    ]
+   },
+   {
+    "q": "Dropout mainly helps reduce",
+    "answer": "overfitting",
+    "wrong": [
+     "memory leaks",
+     "label noise entirely",
+     "input size"
+    ]
+   },
+   {
+    "q": "Which is common for image tasks?",
+    "answer": "CNN",
+    "wrong": [
+     "Linear search",
+     "B-tree",
+     "Regex"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "NLP / LLMs",
+  "aliases": [
+   "nlp",
+   "natural language processing",
+   "llm",
+   "llms",
+   "large language models",
+   "generative ai",
+   "rag",
+   "prompt engineering",
+   "langchain",
+   "transformers"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn tokenisation, embeddings, transformers, prompting and retrieval-augmented generation.",
+  "resources": [
+   {
+    "title": "Hugging Face LLM Course",
+    "url": "https://huggingface.co/learn/llm-course",
+    "type": "Free course"
+   },
+   {
+    "title": "Stanford CS224N",
+    "url": "https://web.stanford.edu/class/cs224n/",
+    "type": "Course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "RAG combines a model with",
+    "answer": "retrieval of relevant documents",
+    "wrong": [
+     "a bigger GPU only",
+     "manual labels",
+     "image filters"
+    ]
+   },
+   {
+    "q": "An embedding is",
+    "answer": "a numeric vector representing meaning",
+    "wrong": [
+     "an HTML tag",
+     "a password",
+     "a chart"
+    ]
+   },
+   {
+    "q": "A hallucination is",
+    "answer": "confident but unsupported output",
+    "wrong": [
+     "a slow response",
+     "a syntax error",
+     "a GPU fault"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Data Analysis",
+  "aliases": [
+   "data analysis",
+   "data analytics",
+   "pandas",
+   "numpy",
+   "exploratory data analysis",
+   "eda"
+  ],
+  "case_sensitive": false,
+  "notes": "Practise cleaning, grouping, joining and summarising data, then explain findings.",
+  "resources": [
+   {
+    "title": "pandas getting started",
+    "url": "https://pandas.pydata.org/docs/getting_started/",
+    "type": "Docs"
+   },
+   {
+    "title": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which measure is least affected by outliers?",
+    "answer": "Median",
+    "wrong": [
+     "Mean",
+     "Sum",
+     "Maximum"
+    ]
+   },
+   {
+    "q": "In pandas, which aggregates by category?",
+    "answer": "groupby",
+    "wrong": [
+     "head",
+     "rename",
+     "astype"
+    ]
+   },
+   {
+    "q": "Correlation between two variables",
+    "answer": "does not by itself prove causation",
+    "wrong": [
+     "proves causation",
+     "means they are equal",
+     "is always positive"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Data Visualization",
+  "aliases": [
+   "data visualization",
+   "data visualisation",
+   "tableau",
+   "power bi",
+   "matplotlib",
+   "dashboards",
+   "dashboard"
+  ],
+  "case_sensitive": false,
+  "notes": "Choose the right chart, keep it clean and build interactive dashboards.",
+  "resources": [
+   {
+    "title": "Power BI training",
+    "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+    "type": "Free course"
+   },
+   {
+    "title": "Tableau free training",
+    "url": "https://www.tableau.com/learn/training",
+    "type": "Videos"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Best chart for a trend over time?",
+    "answer": "Line chart",
+    "wrong": [
+     "Pie chart",
+     "Word cloud",
+     "Gauge"
+    ]
+   },
+   {
+    "q": "Bar chart axes should normally",
+    "answer": "start at zero",
+    "wrong": [
+     "start at the maximum",
+     "be hidden",
+     "be logarithmic always"
+    ]
+   },
+   {
+    "q": "A dashboard should",
+    "answer": "highlight the key measures clearly",
+    "wrong": [
+     "show every column",
+     "use many 3D charts",
+     "avoid labels"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Statistics",
+  "aliases": [
+   "statistics",
+   "statistical analysis",
+   "hypothesis testing",
+   "a/b testing",
+   "probability"
+  ],
+  "case_sensitive": false,
+  "notes": "Study distributions, sampling, confidence intervals, hypothesis tests and regression.",
+  "resources": [
+   {
+    "title": "Khan Academy Statistics",
+    "url": "https://www.khanacademy.org/math/statistics-probability",
+    "type": "Free course"
+   },
+   {
+    "title": "OpenIntro Statistics",
+    "url": "https://www.openintro.org/book/os/",
+    "type": "Free book"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A p-value is the probability of",
+    "answer": "data at least this extreme if the null is true",
+    "wrong": [
+     "the null being true",
+     "the result being important",
+     "making no error"
+    ]
+   },
+   {
+    "q": "Standard deviation measures",
+    "answer": "spread",
+    "wrong": [
+     "central value",
+     "sample size",
+     "skew only"
+    ]
+   },
+   {
+    "q": "A/B testing compares",
+    "answer": "two variants using random groups",
+    "wrong": [
+     "two databases",
+     "two programmers",
+     "two file formats"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Excel",
+  "aliases": [
+   "Excel",
+   "MS Excel",
+   "Microsoft Excel",
+   "spreadsheets"
+  ],
+  "case_sensitive": true,
+  "notes": "Learn formulas, lookups, pivot tables, charts and data validation.",
+  "resources": [
+   {
+    "title": "Microsoft Excel help and learning",
+    "url": "https://support.microsoft.com/en-us/excel",
+    "type": "Docs"
+   },
+   {
+    "title": "Excel Practice Online",
+    "url": "https://excel-practice-online.com/",
+    "type": "Free practice"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which summarises large data by category?",
+    "answer": "Pivot table",
+    "wrong": [
+     "Freeze panes",
+     "Spell check",
+     "Page layout"
+    ]
+   },
+   {
+    "q": "`$A$1` is",
+    "answer": "an absolute reference",
+    "wrong": [
+     "a currency value",
+     "a relative reference",
+     "a comment"
+    ]
+   },
+   {
+    "q": "Which function looks up a value and returns a related one?",
+    "answer": "XLOOKUP",
+    "wrong": [
+     "CONCAT",
+     "ROUND",
+     "TODAY"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Networking",
+  "aliases": [
+   "networking protocols",
+   "computer networks",
+   "tcp/ip",
+   "ccna",
+   "network administration"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn OSI layers, IP addressing, DNS, routing and switching.",
+  "resources": [
+   {
+    "title": "Cisco Networking Academy",
+    "url": "https://www.netacad.com/",
+    "type": "Free courses"
+   }
+  ],
+  "questions": [
+   {
+    "q": "DNS translates",
+    "answer": "names to IP addresses",
+    "wrong": [
+     "IP to MAC only",
+     "files to packets",
+     "HTTP to HTML"
+    ]
+   },
+   {
+    "q": "Which protocol guarantees ordered delivery?",
+    "answer": "TCP",
+    "wrong": [
+     "UDP",
+     "ICMP",
+     "ARP"
+    ]
+   },
+   {
+    "q": "HTTPS default port is",
+    "answer": "443",
+    "wrong": [
+     "80",
+     "22",
+     "25"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Cybersecurity",
+  "aliases": [
+   "cybersecurity",
+   "cyber security",
+   "information security",
+   "penetration testing",
+   "network security",
+   "owasp"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn threats, hardening, encryption, authentication and the OWASP Top 10.",
+  "resources": [
+   {
+    "title": "OWASP Top Ten",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "type": "Guide"
+   },
+   {
+    "title": "TryHackMe",
+    "url": "https://tryhackme.com/",
+    "type": "Practice"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Best defence against SQL injection?",
+    "answer": "Parameterised queries",
+    "wrong": [
+     "Longer URLs",
+     "Hiding buttons",
+     "Using GET"
+    ]
+   },
+   {
+    "q": "Passwords should be stored as",
+    "answer": "salted slow hashes",
+    "wrong": [
+     "plain text",
+     "Base64",
+     "reversible text"
+    ]
+   },
+   {
+    "q": "MFA adds",
+    "answer": "a second proof of identity",
+    "wrong": [
+     "more bandwidth",
+     "a faster login",
+     "a new database"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "UI/UX Design",
+  "aliases": [
+   "ui/ux",
+   "ux design",
+   "ui design",
+   "figma",
+   "user research",
+   "wireframing",
+   "prototyping"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn user research, wireframes, prototypes, visual hierarchy and usability testing.",
+  "resources": [
+   {
+    "title": "Figma Learn",
+    "url": "https://help.figma.com/",
+    "type": "Docs"
+   },
+   {
+    "title": "Laws of UX",
+    "url": "https://lawsofux.com/",
+    "type": "Guide"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A wireframe is",
+    "answer": "a low-fidelity layout sketch",
+    "wrong": [
+     "final code",
+     "a database plan",
+     "a marketing email"
+    ]
+   },
+   {
+    "q": "Usability testing observes",
+    "answer": "real users doing tasks",
+    "wrong": [
+     "server logs only",
+     "designers voting",
+     "code coverage"
+    ]
+   },
+   {
+    "q": "Good contrast mainly improves",
+    "answer": "readability",
+    "wrong": [
+     "file size",
+     "load balancing",
+     "SEO only"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Agile/Scrum",
+  "aliases": [
+   "agile",
+   "scrum",
+   "kanban",
+   "jira"
+  ],
+  "case_sensitive": false,
+  "notes": "Understand sprints, backlog, stand-ups, reviews and retrospectives.",
+  "resources": [
+   {
+    "title": "Scrum Guide",
+    "url": "https://scrumguides.org/",
+    "type": "Official guide"
+   },
+   {
+    "title": "Atlassian Agile Coach",
+    "url": "https://www.atlassian.com/agile",
+    "type": "Guide"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who orders the Product Backlog?",
+    "answer": "Product Owner",
+    "wrong": [
+     "Scrum Master",
+     "Any stakeholder",
+     "Tester"
+    ]
+   },
+   {
+    "q": "A retrospective is for",
+    "answer": "improving how the team works",
+    "wrong": [
+     "estimating salary",
+     "demoing to customers",
+     "writing contracts"
+    ]
+   },
+   {
+    "q": "A Sprint is",
+    "answer": "a fixed time-box of one month or less",
+    "wrong": [
+     "an open-ended phase",
+     "a single meeting",
+     "a release plan only"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Project Management",
+  "aliases": [
+   "project management",
+   "project planning",
+   "stakeholder management",
+   "pmp"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn scope, schedule, risk, stakeholders and reporting.",
+  "resources": [
+   {
+    "title": "PMI",
+    "url": "https://www.pmi.org/",
+    "type": "Body of knowledge"
+   },
+   {
+    "title": "Google Project Management Certificate",
+    "url": "https://www.coursera.org/professional-certificates/google-project-management",
+    "type": "Course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uncontrolled growth of requirements is",
+    "answer": "scope creep",
+    "wrong": [
+     "risk transfer",
+     "baselining",
+     "levelling"
+    ]
+   },
+   {
+    "q": "The critical path is",
+    "answer": "the longest dependent task chain",
+    "wrong": [
+     "the cheapest tasks",
+     "the first task",
+     "the team chart"
+    ]
+   },
+   {
+    "q": "A risk register records",
+    "answer": "risks, impact and responses",
+    "wrong": [
+     "salaries",
+     "source code",
+     "meeting snacks"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Communication",
+  "aliases": [
+   "communication skills",
+   "communication",
+   "presentation skills",
+   "written and verbal"
+  ],
+  "case_sensitive": false,
+  "notes": "Practise clear writing, listening, structured presentations and feedback.",
+  "resources": [
+   {
+    "title": "Google Technical Writing",
+    "url": "https://developers.google.com/tech-writing",
+    "type": "Free course"
+   },
+   {
+    "title": "Toastmasters",
+    "url": "https://www.toastmasters.org/",
+    "type": "Practice clubs"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A good status update starts with",
+    "answer": "the key outcome or decision needed",
+    "wrong": [
+     "every detail in order",
+     "an apology",
+     "jargon"
+    ]
+   },
+   {
+    "q": "Active listening includes",
+    "answer": "checking your understanding",
+    "wrong": [
+     "planning your reply while they talk",
+     "interrupting often",
+     "avoiding questions"
+    ]
+   },
+   {
+    "q": "For a non-technical audience you should",
+    "answer": "use plain language and examples",
+    "wrong": [
+     "add more acronyms",
+     "show raw logs",
+     "read slides word for word"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Teamwork & Leadership",
+  "aliases": [
+   "teamwork",
+   "team work",
+   "leadership",
+   "collaboration",
+   "team player",
+   "mentoring"
+  ],
+  "case_sensitive": false,
+  "notes": "Take ownership, give feedback, resolve conflicts and support teammates.",
+  "resources": [
+   {
+    "title": "Atlassian Team Playbook",
+    "url": "https://www.atlassian.com/team-playbook",
+    "type": "Guide"
+   }
+  ],
+  "questions": [
+   {
+    "q": "When two teammates disagree, first",
+    "answer": "understand both views and the shared goal",
+    "wrong": [
+     "pick your friend's side",
+     "ignore it",
+     "escalate publicly"
+    ]
+   },
+   {
+    "q": "Useful feedback is",
+    "answer": "specific and timely",
+    "wrong": [
+     "vague and delayed",
+     "personal",
+     "only negative"
+    ]
+   },
+   {
+    "q": "Delegating well includes",
+    "answer": "clear outcome and support",
+    "wrong": [
+     "no context",
+     "doing it yourself afterwards",
+     "hiding deadlines"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Digital Marketing",
+  "aliases": [
+   "digital marketing",
+   "seo",
+   "social media marketing",
+   "google ads",
+   "content marketing",
+   "google analytics"
+  ],
+  "case_sensitive": false,
+  "notes": "Learn SEO, content, paid ads, analytics and conversion tracking.",
+  "resources": [
+   {
+    "title": "Google Skillshop",
+    "url": "https://skillshop.withgoogle.com/",
+    "type": "Free course"
+   },
+   {
+    "title": "HubSpot Academy",
+    "url": "https://academy.hubspot.com/",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "SEO aims to improve",
+    "answer": "unpaid search visibility",
+    "wrong": [
+     "email storage",
+     "printing quality",
+     "payroll"
+    ]
+   },
+   {
+    "q": "Conversion rate is",
+    "answer": "share of visitors completing a goal",
+    "wrong": [
+     "number of pages",
+     "ad colour count",
+     "server uptime"
+    ]
+   },
+   {
+    "q": "CTR means",
+    "answer": "click-through rate",
+    "wrong": [
+     "cost to rent",
+     "content type rule",
+     "customer tax record"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Accounting & Finance",
+  "aliases": [
+   "accounting",
+   "financial analysis",
+   "bookkeeping",
+   "financial reporting",
+   "quickbooks",
+   "budgeting"
+  ],
+  "case_sensitive": false,
+  "notes": "Study the three financial statements, double entry, budgeting and ratios.",
+  "resources": [
+   {
+    "title": "AccountingCoach",
+    "url": "https://www.accountingcoach.com/",
+    "type": "Free tutorial"
+   },
+   {
+    "title": "Khan Academy Finance",
+    "url": "https://www.khanacademy.org/economics-finance-domain",
+    "type": "Free course"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which is the accounting equation?",
+    "answer": "Assets = Liabilities + Equity",
+    "wrong": [
+     "Assets = Revenue - Cash",
+     "Equity = Assets + Liabilities",
+     "Profit = Assets - Equity"
+    ]
+   },
+   {
+    "q": "Which statement shows profit over a period?",
+    "answer": "Income statement",
+    "wrong": [
+     "Balance sheet",
+     "Trial balance",
+     "Invoice"
+    ]
+   },
+   {
+    "q": "Every double entry has",
+    "answer": "equal debits and credits",
+    "wrong": [
+     "only debits",
+     "only credits",
+     "no date"
+    ]
+   }
+  ]
+ }
+]

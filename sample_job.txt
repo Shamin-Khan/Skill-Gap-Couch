@@ -1,0 +1,13 @@
+Junior Data Analyst
+
+Requirements
+- Strong Python and SQL
+- Data analysis with pandas
+- Power BI or Tableau dashboards
+- Statistics fundamentals
+- Excellent communication and teamwork
+- Git for version control
+
+Nice to have
+- Machine Learning
+- AWS
