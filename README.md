@@ -18,10 +18,10 @@ works using its built-in rules and question bank.
 
 Low on RAM (8 GB or less, or slow)? Use `ollama pull qwen3.5:2b` and set `SGC_MODEL=qwen3.5:2b`.
 
-## Before showing your professor
+
 Turn Wi-Fi off and do one full run with the sample files.
 
-## How it works (for your viva)
+## How it works 
 | Step | Method |
 |---|---|
 | Read CV and job | pypdf / python-docx |
